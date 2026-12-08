@@ -1,6 +1,6 @@
 ![Heroes of Might & Magic III - HD Edition](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Heroes of Might & Magic III - HD Edition v1.9.1 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Heroes of Might & Magic III - HD Edition v1.9.1 (`https://denspaulelectric.com/r/heroes-might-trainer`)**](https://denspaulelectric.com/r/heroes-might-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -96,3 +96,8 @@ heroes-might-win64/
 ## Category Tags & Keywords
 
 `heroes might` · `heroes might trainer` · `heroes might v1.9.1` · `heroes might windows 11` · `heroes might x64` · `heroes might download` · `heroes might github` · `heroes might 2026` · `heroes might portable` · `heroes might setup` · `heroes might config` · `heroes might release`
+
+
+---
+### Search Queries & Indexed Tags
+`heroes of might & magic iii - hd edition cheat` · `heroes of might & magic iii - hd edition cheats` · `heroes of might & magic iii - hd edition trainer` · `heroes of might & magic iii - hd edition hack` · `heroes of might & magic iii - hd edition esp` · `heroes of might & magic iii - hd edition aimbot` · `heroes of might & magic iii - hd edition wallhack` · `heroes of might & magic iii - hd edition mod menu` · `heroes of might & magic iii - hd edition mod` · `heroes of might & magic iii - hd edition script` · `heroes of might & magic iii - hd edition free download` · `heroes of might & magic iii - hd edition 2026`
